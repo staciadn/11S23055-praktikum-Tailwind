@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spa & Salon Elegan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="font-serif bg-[#fdfcf7] text-gray-800">
+    <!-- Navbar -->
+    <nav
+      class="fixed w-full top-0 left-0 z-50 bg-white/80 backdrop-blur-md shadow-md"
+    >
+      <div
+        class="container mx-auto flex justify-between items-center py-4 px-6"
+      >
+        <h1 class="text-2xl font-bold text-emerald-700">Spa Elegan</h1>
+        <ul class="flex space-x-6 font-medium">
+          <li>
+            <a href="#hero" class="hover:text-emerald-600 transition">Home</a>
+          </li>
+          <li>
+            <a href="#about" class="hover:text-emerald-600 transition"
+              >Tentang</a
+            >
+          </li>
+          <li>
+            <a href="#services" class="hover:text-emerald-600 transition"
+              >Layanan</a
+            >
+          </li>
+          <li>
+            <a href="#gallery" class="hover:text-emerald-600 transition"
+              >Galeri</a
+            >
+          </li>
+          <li>
+            <a href="#testimonials" class="hover:text-emerald-600 transition"
+              >Testimoni</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="hover:text-emerald-600 transition"
+              >Kontak</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section
+      id="hero"
+      class="h-screen flex items-center justify-center bg-gradient-to-br from-[#f7c5cc] via-[#fdfcf7] to-[#6bbf8d] text-center px-6"
+    >
+      <div>
+        <h2 class="text-5xl md:text-6xl font-extrabold mb-6 text-emerald-900">
+          Spa & Salon Elegan
+        </h2>
+        <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto text-gray-700">
+          Rasakan kemewahan, ketenangan, dan perawatan tubuh terbaik dengan
+          sentuhan profesional kami.
+        </p>
+        <a
+          href="#contact"
+          class="bg-emerald-600 text-white px-8 py-3 rounded-full font-semibold shadow-lg hover:bg-emerald-700 transition"
+          >Reservasi Sekarang</a
+        >
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section id="about" class="py-20 container mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <img
+          src="spa about.jpg"
+          alt="Tentang Spa"
+          class="rounded-2xl shadow-xl border-4 border-rose-200"
+        />
+        <div>
+          <h3 class="text-3xl font-bold text-emerald-700 mb-4">Tentang Kami</h3>
+          <p class="mb-4 text-gray-700">
+            Kami adalah Spa & Salon Elegan, menghadirkan perawatan premium
+            dengan suasana nyaman dan tenang. Tim kami terdiri dari terapis
+            profesional yang berkomitmen memberikan pengalaman terbaik.
+          </p>
+          <ul class="space-y-2 text-gray-700">
+            <li><strong>Email:</strong> spa@email.com</li>
+            <li><strong>WhatsApp:</strong> 0812-xxxx-xxxx</li>
+            <li><strong>Lokasi:</strong> Jl. Anggrek Indah No.12, Jakarta</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services -->
+    <section id="services" class="bg-[#f7c5cc]/20 py-20">
+      <div class="container mx-auto px-6 text-center">
+        <h3 class="text-3xl font-bold text-emerald-700 mb-12">Layanan Kami</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition"
+          >
+            <h4 class="text-xl font-semibold mb-3 text-emerald-600">
+              Body Spa
+            </h4>
+            <p>Relaksasi tubuh penuh dengan aromaterapi menenangkan.</p>
+          </div>
+          <div
+            class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition"
+          >
+            <h4 class="text-xl font-semibold mb-3 text-emerald-600">
+              Facial Glow
+            </h4>
+            <p>Perawatan wajah untuk kulit cerah, sehat, dan bercahaya.</p>
+          </div>
+          <div
+            class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition"
+          >
+            <h4 class="text-xl font-semibold mb-3 text-emerald-600">
+              Hair Treatment
+            </h4>
+            <p>Perawatan rambut eksklusif untuk tampilan elegan & sehat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Gallery -->
+    <section id="gallery" class="py-20 container mx-auto px-6">
+      <h3 class="text-3xl font-bold text-emerald-700 text-center mb-12">
+        Galeri Spa
+      </h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <img
+          src="spa.jpg"
+          alt="Galeri 1"
+          class="rounded-xl shadow-lg hover:scale-105 transition"
+        />
+        <img
+          src="tempat.jpg"
+          alt="Galeri 2"
+          class="rounded-xl shadow-lg hover:scale-105 transition"
+        />
+        <img
+          src="client.jpg"
+          alt="Galeri 3"
+          class="rounded-xl shadow-lg hover:scale-105 transition"
+        />
+      </div>
+    </section>
+
+    <!-- 5. Testimonials -->
+    <section
+      id="testimonials"
+      class="bg-gradient-to-r from-[#6bbf8d]/20 to-[#f7c5cc]/30 py-20"
+    >
+      <div class="container mx-auto px-6 text-center">
+        <h3 class="text-3xl font-bold text-emerald-700 mb-12">
+          Testimoni Pelanggan
+        </h3>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <p class="italic mb-4">
+              "Pengalaman spa terbaik! Ruangan nyaman dan hasil luar biasa."
+            </p>
+            <span class="font-semibold text-emerald-600">– Anisa</span>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <p class="italic mb-4">
+              "Facial di sini bikin wajah glowing banget, stafnya ramah."
+            </p>
+            <span class="font-semibold text-emerald-600">– Sinta</span>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <p class="italic mb-4">
+              "Hair treatmentnya bikin rambutku lembut dan berkilau."
+            </p>
+            <span class="font-semibold text-emerald-600">– Rina</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section id="contact" class="py-20 container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold text-emerald-700 mb-6">
+        Reservasi Sekarang
+      </h3>
+      <p class="mb-6 text-gray-700">
+        Hubungi kami untuk memesan jadwal spa & salon Anda.
+      </p>
+      <a
+        href="mailto:staciasiallagan@gmail.com"
+        class="bg-emerald-600 text-white px-6 py-3 rounded-full font-semibold shadow-md hover:bg-emerald-700 transition"
+      >
+        Email: staciasiallagan@gmail.com
+      </a>
+      <a
+        href="https://wa.me/6287765830607"
+        target="_blank"
+        class="ml-4 bg-pink-500 text-white px-6 py-3 rounded-full font-semibold shadow-md hover:bg-pink-600 transition"
+      >
+        WhatsApp: 087765830607
+      </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-900 text-gray-100 text-center py-4">
+      <p>&copy; 2025 Spa & Salon Elegan. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
